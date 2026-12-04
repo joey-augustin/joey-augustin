@@ -38,7 +38,7 @@ Hi! I'm Joey, a lifelong learner building skills in database design, analytics, 
 
 | Project | What it is | Tech |
 |---|---|---|
-| [**Books-R-Us**](https://github.com/joey-augustin/Books-R-Us-Docker) | Containerized book service that runs a frontend and a Spring REST API together with Docker Compose, with a GitHub Actions CI pipeline that builds and tests the backend | Java, Spring Boot, Gradle, Docker, GitHub Actions |
+| [**Books-R-Us**](https://github.com/joey-augustin/Books-R-Us-Docker) | Full-stack bookstore with a React frontend and a Spring Boot REST API backed by MySQL, with the schema managed through Flyway migrations. GitHub Actions pipelines test and build both apps and publish their Docker images to the GitHub Container Registry, and Docker Compose runs the full stack from those images | Java, Spring Boot, Gradle, MySQL, Flyway, React, Vite, Docker, GitHub Actions, GHCR |
 | [**Fantasy Creatures App**](https://github.com/joey-augustin/Java.Fantasy.Creatures.App) | Abstract class hierarchy, file persistence, and JUnit 5 tests to manage fantasy creatures | Java, JUnit 5 |
 | [**Driving Range Database**](https://github.com/joey-augustin/SSMS.Driving.Range) | Relational database and ERDs for a fictional driving range business | SQL Server |
 | [**Manna Coffee Cart**](https://github.com/joey-augustin/UI.UX.Manna.Coffee.Cart) | High-fidelity website design focused on prototyping and the design process | Figma |
