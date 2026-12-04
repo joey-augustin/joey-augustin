@@ -46,7 +46,7 @@ Hi! I'm Joey, a lifelong learner building skills in database design, analytics, 
 
 ## 🎯 Areas of Interest
 
-Database Development • Data Analytics • AI • Front-End Development • UI/UX Design & Research
+Full-Stack Development • Database Development • AI • Data Analytics • UI/UX Design & Research
 
 ## 📫 Contact
 
