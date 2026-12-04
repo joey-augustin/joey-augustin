@@ -1,5 +1,4 @@
 <h1 align="center">Joey Augustin</h1>
-</p>
 <p align="center">
   <b>Second-year Web Programming & Database Development student at Dunwoody College of Technology</b><br>
 </p> 
@@ -13,7 +12,7 @@
 
 ## 👋 About Me
 
-Hi! I'm Joey, a Web Programming & Database Development student graduating from Dunwoody May 2027. I build full-stack applications backed by well-designed databases, from schema design and migrations to REST APIs, React frontends, and containerized deployments with CI/CD. I'm looking for roles in full-stack development, database development, and data analytics.
+Hi! I'm Joey, a Web Programming & Database Development student graduating from Dunwoody in May 2027. I build full-stack applications backed by well-designed databases, from schema design and migrations to REST APIs, React frontends, and containerized deployments with CI/CD. I'm looking for roles in full-stack development, database development, and data analytics.
 
 ## 🛠️ Skills
 
