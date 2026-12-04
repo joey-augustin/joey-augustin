@@ -13,7 +13,7 @@
 
 ## 👋 About Me
 
-Hi! I'm Joey, a lifelong learner building skills in database design, analytics, and application development. I'm looking for roles in database development and data analytics.
+Hi! I'm Joey, a lifelong learner building skills in application development, database design, and analytics. I'm looking for roles in full-stack development, database development, and data analytics.
 
 ## 🛠️ Skills
 
